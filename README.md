@@ -1,6 +1,6 @@
 # layerops - GDS layer remap / filter / merge for gdsfactory
 
-![license](https://img.shields.io/badge/license-MIT-blue.svg)
+![tests](https://github.com/jimsweeney/layerops/actions/workflows/ci.yml/badge.svg) ![license](https://img.shields.io/badge/license-MIT-blue.svg)
 
 `layerops` applies layer-level edits to a GDS layout (or a gdsfactory `Component`): remap layers, keep or drop
 a set of layers, and union overlapping polygons within a layer. These are the everyday cleanup steps in PDK
