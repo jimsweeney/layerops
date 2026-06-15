@@ -1,0 +1,5 @@
+numpy>=1.21
+gdstk>=0.9
+# gdsfactory is optional: only needed to read a Component directly.
+# A GDS file works without it.
+# gdsfactory>=6.0
